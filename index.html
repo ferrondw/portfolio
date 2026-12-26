@@ -30,7 +30,7 @@
             {% unless project.hidden %}
             <div class="projectCard" onclick="window.location.href='{{ project.url | relative_url }}'">
                 <img class="projectCover" loading="lazy" src="/assets/images/covers/{{ project.slug }}.png"
-                    alt="Project cover" onerror="this.src='{{ `/assets/images/covers/default.png` | relative_url }}'">
+                    alt="Project cover" onerror="this.src=`{{ '/assets/images/covers/default.png' | relative_url }}`">
 
                 <div class="background"></div>
 
@@ -60,7 +60,7 @@
             {% if project.hidden %}
             <div class="projectCard hidden" onclick="window.location.href='{{ project.url | relative_url }}'">
                 <img class="projectCover" loading="lazy" src="/assets/images/covers/{{ project.slug }}.png"
-                    alt="Project cover" onerror="this.src='{{ `/assets/images/covers/default.png` | relative_url }}'">
+                    alt="Project cover" onerror="this.src=`{{ '/assets/images/covers/default.png' | relative_url }}`">
 
                 <div class="background"></div>
 
