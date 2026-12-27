@@ -877,7 +877,7 @@ body {
                 justify-content: center;
 
                 .projectCard {
-                    height: 220px;
+                    height: max-content;
 
                     .background {
                         background: linear-gradient(to right, var(--project-gradient-start) 30%, var(--project-gradient-end) 100%);
