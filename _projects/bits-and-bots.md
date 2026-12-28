@@ -7,4 +7,11 @@ tags:
 - C#
 - 3D
 - Shader Graph
+links:
+- name: GitHub
+  href: "https://github.com/ferrondw/bits-and-bots"
+  icon: "github"
+- name: GitHub Wiki
+  href: "https://github.com/ferrondw/bits-and-bots/wiki"
+  icon: "github"
 ---

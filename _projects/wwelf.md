@@ -8,6 +8,16 @@ tags:
 - 3D
 - Shader Graph
 - Game Jam
+links:
+- name: GitHub
+  href: "https://github.com/ferrondw/wwelf"
+  icon: "github"
+- name: Itch.io
+  href: "https://yakanashe.itch.io/wwelf"
+  icon: "itch"
+- name: HJGJ
+  href: "https://itch.io/jam/hku-holly-jolly-game-jam"
+  icon: "itch"
 ---
 
 # Introduction

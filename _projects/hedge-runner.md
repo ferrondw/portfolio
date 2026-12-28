@@ -8,6 +8,10 @@ tags:
 - 3D
 - Blender
 - Shader Graph
+links:
+- name: GitHub
+  href: "https://github.com/ferrondw/maze-generation"
+  icon: "github"
 ---
 
 # Maze Generation

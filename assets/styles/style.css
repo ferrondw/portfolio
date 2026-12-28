@@ -649,6 +649,47 @@ body {
                 color: var(--text-semi);
                 text-align: center;
             }
+
+            .links {
+                width: 100%;
+                display: flex;
+                justify-content: center;
+                margin: 12px 0px;
+                gap: 12px;
+
+                a {
+                    display: flex;
+                    flex-direction: row;
+                    align-items: center;
+                    justify-content: center;
+                    gap: 8px;
+                    width: max-content;
+                    border-radius: 8px;
+                    border: var(--element-edge);
+                    background-color: var(--background);
+                    color: var(--text);
+                    padding: 4px 8px;
+                    transition: var(--transition);
+                    background-color: var(--tag-background);
+
+                    svg {
+                        width: 22px;
+                        height: 22px;
+                        fill: var(--text);
+                    }
+
+                    &:hover {
+                        cursor: pointer;
+                        border: var(--element-edge-hover);
+                        transition: var(--transition);
+                        color: var(--accent);
+
+                        svg {
+                            fill: var(--accent);
+                        }
+                    }
+                }
+            }
         }
 
         .markdownOutput {

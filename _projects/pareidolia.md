@@ -7,4 +7,8 @@ tags:
 - C#
 - 2D
 - Shader Graph
+links:
+- name: GitHub
+  href: "https://github.com/ferrondw/pareidolia"
+  icon: "github"
 ---

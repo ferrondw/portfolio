@@ -4,6 +4,10 @@ description: A choose your own adventure text story written in JavaScript as beg
 hidden: false
 tags:
 - JavaScript
+links:
+- name: GitHub
+  href: "https://github.com/ferrondw/the-clockwork"
+  icon: "github"
 ---
 
 # Introduction

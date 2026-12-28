@@ -8,4 +8,11 @@ tags:
 - 2D
 - Game Jam
 - Shader Graph
+links:
+- name: GitHub
+  href: "https://github.com/ferrondw/illegal-motorboating"
+  icon: "github"
+- name: Itch.io
+  href: "https://tenseven.itch.io/illegal-motorboating"
+  icon: "itch"
 ---

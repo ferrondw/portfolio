@@ -7,6 +7,10 @@ tags:
 - C#
 - 2D
 - Game Jam
+links:
+- name: Itch.io
+  href: "https://yakanashe.itch.io/meow"
+  icon: "itch"
 ---
 
 # Jam Results

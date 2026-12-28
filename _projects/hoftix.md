@@ -6,4 +6,8 @@ tags:
 - Unity
 - C#
 - 3D
+links:
+- name: GitHub
+  href: "https://github.com/ferrondw/hoftix"
+  icon: "github"
 ---

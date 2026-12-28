@@ -7,4 +7,11 @@ tags:
 - C#
 - 2D
 - Game Jam
+links:
+- name: GitHub
+  href: "https://github.com/ferrondw/entropy-jam"
+  icon: "github"
+- name: Itch.io
+  href: "https://tenseven.itch.io/hamstergeddon"
+  icon: "itch"
 ---

@@ -5,4 +5,8 @@ hidden: true
 tags:
 - Unity
 - C#
+links:
+- name: GitHub
+  href: "https://github.com/ferrondw/wiskunde-keuzedeel-1"
+  icon: "github"
 ---
